@@ -8,10 +8,11 @@ With Node 22 or 24 and Git:
 npm ci --ignore-scripts
 npm run validate
 npm test
+node scripts/verify-reviewer-journey.mjs
 git diff --check
 ```
 
-Use a writable npm cache in managed environments. CI has read-only permissions, pinned actions and a lockfile. Tests require no credentials.
+Use a writable npm cache in managed environments. CI has read-only permissions, pinned actions and a lockfile. Tests require no credentials. `scripts/verify-reviewer-journey.mjs` deterministically checks all five positive cases, three negative cases, OAuth step-up metadata, and the 50-entry room ledger / TTL retention disclosures tracked under Linear `VRI-313` and GitHub Issue `#4`.
 
 ## Public preflight
 

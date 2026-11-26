@@ -12,6 +12,7 @@ Reviewed 2026-11-12. **Publication remains blocked by hosted verification and pu
 - [x] Add schema and workflow regression checks; maintain OAuth, quota, concurrency and package checks.
 - [x] Configure Clerk profile/email scopes and exact MCP audience.
 - [x] Add reproducible CI, public preflight, and authenticated catalog comparison.
+- [x] Add deterministic reviewer-journey (5 positive, 3 negative), step-up OAuth recovery, and Cloud room retention verification (`scripts/verify-reviewer-journey.mjs`, Linear `VRI-313`, GitHub Issue `#4`).
 - [x] Preserve the optional offline canvas and truthful capability descriptions.
 
 See docs/workflow-alignment.md for source precedence and docs/release-verification.md for evidence and commands.
