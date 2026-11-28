@@ -4,6 +4,13 @@ Checked 2026-11-12 against the public ACR and Clerk services. Status: **blocked 
 
 ## Latest release checks
 
+On November 28 (Pacific), all 35 package tests and package validation passed at
+`b5dcea7`. The hosted checker passed all eight public preflight checks and all
+seven credential-rejection checks. The saved reviewer signup had no matching
+Clerk user, so authenticated `tools/list` parity and the five positive and three
+negative ChatGPT prompts still require an isolated Cloud Pro or Enterprise
+reviewer account connected through host OAuth with `profile` and `email` scopes.
+
 On November 17 (Pacific), AgentMail accepted the configured key and created a dedicated inbox. ACR signup remained on the form after submission, with a Turnstile field present. No verification email arrived during the check. Interactive consent, paid tool calls and reviewer scenarios still require an accessible reviewer account. The 15 public and credential-rejection checks passed again. The following November 12 observations are historical.
 
 ## AgentMail retry after environment update
